@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Project Roadmap - Monochrome Style</title>
+        <style>
+            body {
+                font-family:
+                    "Pretendard",
+                    -apple-system,
+                    sans-serif;
+                background-color: #ffffff;
+                color: #1a1a1a;
+                line-height: 1.5;
+                margin: 0;
+                padding: 40px;
+            }
+
+            .container {
+                max-width: 900px;
+                margin: 0 auto;
+            }
+
+            header {
+                border-bottom: 2px solid #000;
+                padding-bottom: 20px;
+                margin-bottom: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-end;
+            }
+
+            header h1 {
+                margin: 0;
+                font-size: 2rem;
+                letter-spacing: -1px;
+            }
+
+            header p {
+                margin: 0;
+                color: #666;
+                font-weight: 500;
+            }
+
+            .week-section {
+                display: grid;
+                grid-template-columns: 100px 1fr 1fr;
+                gap: 30px;
+                padding: 30px 0;
+                border-bottom: 1px solid #eee;
+            }
+
+            .week-number {
+                font-size: 1.2rem;
+                font-weight: 900;
+                color: #000;
+            }
+
+            .column-title {
+                font-size: 0.75rem;
+                font-weight: 800;
+                color: #888;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+                margin-bottom: 15px;
+                display: block;
+                border-left: 2px solid #000;
+                padding-left: 8px;
+            }
+
+            ul {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+            }
+
+            li {
+                font-size: 0.9rem;
+                margin-bottom: 8px;
+                color: #333;
+                display: flex;
+                align-items: flex-start;
+            }
+
+            li::before {
+                content: "—";
+                margin-right: 8px;
+                color: #ccc;
+            }
+
+            .empty {
+                color: #ccc;
+                font-size: 0.85rem;
+                font-style: italic;
+            }
+
+            /* 강조 텍스트 */
+            .highlight {
+                font-weight: 600;
+                color: #000;
+            }
+
+            @media (max-width: 600px) {
+                .week-section {
+                    grid-template-columns: 1fr;
+                    gap: 20px;
+                }
+                .week-number {
+                    border-bottom: 1px solid #000;
+                    padding-bottom: 5px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>SCHEDULE</h1>
+                <p>Planning & Design Process</p>
+            </header>
+
+            <div class="week-section">
+                <div class="week-number">WEEK 01</div>
+                <div class="column">
+                    <span class="column-title">기획</span>
+                    <ul>
+                        <li class="highlight">주제 선정</li>
+                        <li>아이템 브레인스토밍</li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <span class="column-title">디자인</span>
+                    <div class="empty">준비 단계</div>
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-number">WEEK 02</div>
+                <div class="column">
+                    <span class="column-title">기획</span>
+                    <ul>
+                        <li class="highlight">주제 확립 및 기획서 작성</li>
+                        <li>팀 소개 / 로드맵 수립</li>
+                        <li>참가 공모전 리서치</li>
+                        <li>데스크 리서치 (2025 트렌드)</li>
+                        <li>한 줄 컨셉 도출</li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <span class="column-title">디자인</span>
+                    <ul>
+                        <li>디자인 레퍼런스 수집</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-number">WEEK 03</div>
+                <div class="column">
+                    <span class="column-title">기획</span>
+                    <ul>
+                        <li class="highlight">기획서 마무리 및 분석</li>
+                        <li>3C 분석 / SWOT 분석</li>
+                        <li>벤치마킹 & 포지셔닝맵</li>
+                        <li>주·부 사용자 선정 / 페르소나</li>
+                        <li>고객여정지도(CJM) / 메뉴구조도(IA)</li>
+                        <li>콘셉트 시트 제작 / 프로젝트 브리프</li>
+                        <li class="highlight">최종 결론 도출</li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <span class="column-title">디자인</span>
+                    <ul>
+                        <li>와이어 프레임(Wireframe)</li>
+                        <li>디자인 컨셉 수립</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="week-section">
+                <div class="week-number">WEEK 04</div>
+                <div class="column">
+                    <span class="column-title">기획</span>
+                    <ul>
+                        <li>기획 최종 검토</li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <span class="column-title">디자인</span>
+                    <ul>
+                        <li class="highlight">디자인 컨셉 고도화</li>
+                        <li>BI 디자인 (Brand Identity)</li>
+                        <li>인터페이스(UI) 디자인</li>
+                        <li>와이어 프레임 최종안</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
